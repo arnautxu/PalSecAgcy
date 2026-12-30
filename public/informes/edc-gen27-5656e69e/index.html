@@ -1,0 +1,454 @@
+<title>Carrera · Gener 2027</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="Proposta de calendari d'Instagram de gener per a dues clíniques dentals, amb el resum del que va funcionar al desembre. Mostra el calendari setmana a setmana, les portades de cada publicació i maquetes del feed; es pot obrir cada post per llegir-ne el text i les diapositives.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: PalSec editorial column; summary first, then a week-by-week calendar, two account grids that open each post, and the SEO report last. */
+:root {
+  --bg: #ffffff;
+  --fg: #282828;
+  --frame: #f2f2f2;
+  --line: rgb(40 40 40 / .14);
+  --muted: rgb(40 40 40 / .62);
+  --accent: #d50000;
+  --accent-soft: rgb(213 0 0 / .08);
+  --ok: #1f6b45;
+  --ok-soft: rgb(31 107 69 / .1);
+  --shade: rgb(20 20 20 / .72);
+  --sans: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #161616; --fg: #ededed; --frame: #222222; --line: rgb(237 237 237 / .14);
+    --muted: rgb(237 237 237 / .62); --accent: #ff4a4a; --accent-soft: rgb(255 74 74 / .12);
+    --ok: #6fcf9a; --ok-soft: rgb(111 207 154 / .12); --shade: rgb(0 0 0 / .8); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #161616; --fg: #ededed; --frame: #222222; --line: rgb(237 237 237 / .14);
+  --muted: rgb(237 237 237 / .62); --accent: #ff4a4a; --accent-soft: rgb(255 74 74 / .12);
+  --ok: #6fcf9a; --ok-soft: rgb(111 207 154 / .12); --shade: rgb(0 0 0 / .8); color-scheme: dark;
+}
+* { box-sizing: border-box; }
+img { height: auto; }
+body { background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 15px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 1120px; margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-weight: 400; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+.eyebrow { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.mono { font-family: var(--mono); }
+.num { font-variant-numeric: tabular-nums; }
+
+/* header */
+header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--bg); box-shadow: inset 0 -1px var(--line); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 21; background: var(--bg); }
+.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 56px; }
+.logo { width: 92px; height: auto; display: block; }
+.logo .ink { fill: var(--fg); }
+nav.sec { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+nav.sec a { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--fg); text-decoration: none; padding: 8px 10px; border-radius: 999px; white-space: nowrap; }
+nav.sec a:hover { background: var(--frame); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+
+/* hero */
+.hero { padding-block: 56px 32px; display: grid; gap: 20px; }
+.hero h1 { font-size: clamp(34px, 5.4vw, 64px); line-height: 1.05; letter-spacing: -.05em; max-width: 16ch; }
+.hero h1 em { font-style: normal; color: var(--accent); }
+.hero .lead { max-width: 60ch; font-size: clamp(15px, 1.5vw, 18px); color: var(--muted); }
+
+section { padding-block: 48px; box-shadow: inset 0 1px var(--line); }
+.sec-head { display: grid; gap: 10px; margin-bottom: 28px; }
+.sec-head h2 { font-size: clamp(26px, 3.4vw, 40px); letter-spacing: -.04em; line-height: 1.15; }
+.sec-head p { max-width: 62ch; color: var(--muted); }
+
+/* summary tiles */
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.tile { background: var(--frame); border-radius: 10px; padding: 20px; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.tile .big { font-size: clamp(30px, 3.6vw, 44px); letter-spacing: -.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+.tile .big small { font-size: .45em; letter-spacing: 0; color: var(--muted); }
+.tile p { font-size: 13px; color: var(--muted); }
+.tile.red .big { color: var(--accent); }
+
+.ask { margin-top: 28px; display: grid; gap: 12px; }
+.ask-box { border: 1px solid var(--line); border-radius: 10px; padding: 20px 22px; min-width: 0; }
+.ask-box h3 { font-size: 17px; margin-bottom: 12px; letter-spacing: -.01em; }
+.ask-box ol, .ask-box ul { margin: 0; padding-left: 20px; display: grid; gap: 8px; font-size: 14px; }
+.ask-box.need { border-color: var(--accent); background: var(--accent-soft); }
+.ask-box.need h3 { color: var(--accent); }
+
+/* calendar */
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-bottom: 20px; font-size: 13px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 8px; }
+.week { display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding-block: 18px; box-shadow: inset 0 1px var(--line); }
+.week:first-of-type { box-shadow: none; }
+.week-label { display: grid; gap: 2px; align-content: start; }
+.week-label strong { font-weight: 500; font-size: 15px; }
+.week-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 12px; min-width: 0; }
+.mini { appearance: none; border: 0; background: none; padding: 0; text-align: left; color: inherit; font: inherit; cursor: pointer; display: grid; gap: 6px; align-content: start; min-width: 0; }
+.mini img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; display: block; background: var(--frame); }
+.mini .meta { display: flex; align-items: center; gap: 6px; font-family: var(--mono); font-size: 10.5px; letter-spacing: .04em; text-transform: uppercase; }
+.mini .t { font-size: 12.5px; line-height: 1.35; }
+.mini:hover img { outline: 2px solid var(--fg); outline-offset: 2px; }
+
+.acc { display: inline-flex; align-items: center; justify-content: center; min-width: 26px; height: 18px; padding: 0 6px; border-radius: 4px; font-family: var(--mono); font-size: 10.5px; font-weight: 500; letter-spacing: .02em; }
+.acc.L { background: var(--fg); color: var(--bg); }
+.acc.T { background: var(--accent); color: #fff; }
+
+/* account grids */
+.acct-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; margin-bottom: 20px; }
+.acct-head .facts { font-size: 13px; color: var(--muted); }
+.grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px 16px; }
+.card { appearance: none; border: 0; background: none; padding: 0; color: inherit; font: inherit; text-align: left; cursor: pointer; display: grid; gap: 10px; align-content: start; min-width: 0; }
+.card .ph { position: relative; }
+.card img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 8px; display: block; background: var(--frame); transition: transform .4s cubic-bezier(.32,.72,0,1); }
+.card:hover img { transform: translateY(-3px); }
+.card .row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; font-family: var(--mono); font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.card h3 { font-size: 16px; line-height: 1.3; letter-spacing: -.01em; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { font-family: var(--mono); font-size: 10.5px; letter-spacing: .04em; text-transform: uppercase; padding: 3px 8px; border-radius: 999px; background: var(--frame); color: var(--fg); white-space: nowrap; }
+.chip.need { background: var(--accent-soft); color: var(--accent); }
+.chip.ok { background: var(--ok-soft); color: var(--ok); }
+.note { margin-top: 24px; padding: 16px 18px; border-radius: 10px; background: var(--frame); font-size: 14px; max-width: 80ch; }
+
+/* lightbox */
+dialog#post { border: 0; padding: 0; width: min(1000px, 100vw - 24px); max-height: calc(100dvh - 24px); border-radius: 14px; background: var(--bg); color: var(--fg); overflow: hidden; }
+dialog#post::backdrop { background: var(--shade); }
+.lb { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); max-height: calc(100dvh - 24px); }
+.lb-media { background: var(--frame); position: relative; display: grid; align-content: center; min-width: 0; }
+.strip { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.strip::-webkit-scrollbar { display: none; }
+.strip img { flex: 0 0 100%; width: 100%; aspect-ratio: 4 / 5; object-fit: contain; scroll-snap-align: center; display: block; max-height: calc(100dvh - 90px); }
+.lb-nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 12px; }
+.lb-nav button, .lb-close { appearance: none; border: 1px solid var(--line); background: var(--bg); color: var(--fg); width: 36px; height: 36px; border-radius: 50%; cursor: pointer; font-size: 16px; line-height: 1; display: inline-flex; align-items: center; justify-content: center; }
+.lb-nav button:disabled { opacity: .3; cursor: default; }
+.dots { display: flex; gap: 6px; }
+.dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--line); }
+.dots i.on { background: var(--fg); }
+.lb-text { padding: 24px 26px 28px; overflow-y: auto; display: grid; gap: 16px; align-content: start; min-width: 0; }
+.lb-text .top-row { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+.lb-text h3 { font-size: 22px; letter-spacing: -.03em; line-height: 1.2; }
+.lb-text .blk { display: grid; gap: 6px; }
+.lb-text .blk p, .lb-text .blk li { font-size: 14px; }
+.lb-text ol { margin: 0; padding-left: 20px; display: grid; gap: 4px; }
+.caption { white-space: pre-line; font-size: 14px; background: var(--frame); border-radius: 8px; padding: 14px 16px; }
+.tags { font-family: var(--mono); font-size: 12px; color: var(--muted); word-break: break-word; }
+.pend { font-size: 14px; border-left: 2px solid var(--accent); padding-left: 12px; }
+
+/* SEO */
+.seo-lead { font-size: clamp(17px, 1.9vw, 21px); line-height: 1.5; max-width: 62ch; letter-spacing: -.01em; }
+.kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 28px; }
+.kpi { background: var(--frame); border-radius: 10px; padding: 20px; display: grid; gap: 8px; min-width: 0; }
+.kpi .ft { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; font-variant-numeric: tabular-nums; }
+.kpi .from { font-size: 18px; color: var(--muted); }
+.kpi .arrow { color: var(--muted); }
+.kpi .to { font-size: clamp(28px, 3.2vw, 38px); letter-spacing: -.04em; line-height: 1; }
+.kpi.up .to { color: var(--ok); }
+.kpi.flat .to { color: var(--fg); }
+.kpi p { font-size: 13px; color: var(--muted); }
+.sub { margin-top: 44px; display: grid; gap: 14px; }
+.sub h3 { font-size: 20px; letter-spacing: -.02em; }
+.sub > p { max-width: 70ch; font-size: 14.5px; }
+.tbl { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+th { font-family: var(--mono); font-weight: 500; font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); background: var(--frame); }
+td.r, th.r { text-align: right; }
+.funnel { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.fstep { border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; display: grid; gap: 4px; min-width: 0; }
+.fstep .big { font-size: 34px; letter-spacing: -.04em; line-height: 1; }
+.fstep p { font-size: 13px; color: var(--muted); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.small { font-size: 13px; color: var(--muted); max-width: 75ch; }
+.steps { margin: 0; padding: 0; list-style: none; display: grid; gap: 0; counter-reset: s; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 36px 1fr; gap: 12px; padding-block: 14px; box-shadow: inset 0 1px var(--line); font-size: 14.5px; }
+.steps li::before { content: counter(s, decimal-leading-zero); font-family: var(--mono); font-size: 12px; color: var(--accent); padding-top: 3px; }
+.steps strong { font-weight: 500; }
+
+/* feed phones */
+.phones { display: grid; grid-template-columns: repeat(2, minmax(0, 340px)); gap: 32px; justify-content: center; }
+.phone { margin: 0; display: grid; gap: 12px; justify-items: center; min-width: 0; }
+.screen { width: 100%; height: 640px; overflow-y: auto; border: 8px solid var(--fg); border-radius: 36px; background: #fff; scrollbar-width: none; }
+.screen img { display: block; width: 100%; }
+.phone figcaption { display: flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; }
+/* SEO comparisons */
+.cmp-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.cmp { background: var(--frame); border-radius: 10px; padding: 22px; display: grid; gap: 16px; align-content: start; min-width: 0; }
+.cmp-bars { display: grid; gap: 10px; }
+.cb { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "l v" "b b"; gap: 4px 12px; font-size: 13px; color: var(--muted); }
+.cb span { grid-area: l; }
+.cb b { grid-area: v; font-weight: 400; color: var(--fg); }
+.cb i { grid-area: b; display: block; height: 14px; width: var(--w); min-width: 6px; border-radius: 0 4px 4px 0; background: var(--muted); opacity: .45; }
+.cb.now b { font-size: 22px; letter-spacing: -.03em; }
+.cb.now i { background: var(--accent); opacity: 1; }
+.cmp-gain { font-size: 15px; font-weight: 500; color: var(--accent); }
+.pos-jump { display: flex; align-items: center; gap: 18px; }
+.pos-jump > div { display: grid; gap: 2px; }
+.pos-jump .num { font-size: 30px; letter-spacing: -.04em; line-height: 1; color: var(--muted); }
+.pos-jump .now .num { font-size: 44px; color: var(--fg); }
+.pos-jump small { font-size: 12px; color: var(--muted); }
+.pos-jump .arrow { font-size: 22px; color: var(--muted); }
+.hbars { display: grid; gap: 10px; max-width: 760px; }
+.hb { display: grid; grid-template-columns: 200px 1fr 64px; align-items: center; gap: 12px; font-size: 13.5px; }
+.hb .n { min-width: 0; overflow-wrap: anywhere; color: var(--muted); }
+.hb .track { display: block; }
+.hb .track i { display: block; height: 18px; width: var(--w); min-width: 4px; border-radius: 0 4px 4px 0; background: var(--muted); opacity: .4; }
+.hb b { font-weight: 400; text-align: right; }
+.hb.me .n { color: var(--fg); font-weight: 500; }
+.hb.me .track i { background: var(--accent); opacity: 1; }
+.hb.me b { font-weight: 600; color: var(--accent); }
+.hb:hover .track i { opacity: .7; }
+.hb.me:hover .track i { opacity: 1; }
+.ladder { display: grid; gap: 8px; max-width: 760px; }
+.lad-axis { position: relative; height: 40px; margin-left: 212px; margin-right: 56px; font-family: var(--mono); font-size: 10.5px; color: var(--muted); }
+.lad-axis span { position: absolute; bottom: 0; left: var(--x); transform: translateX(-50%); }
+.lad-axis strong { position: absolute; top: 0; left: var(--x); width: var(--w); font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--ok); border-bottom: 2px solid var(--ok); padding-bottom: 2px; font-size: 10px; }
+.lad-axis em { position: absolute; top: 0; bottom: -400px; left: var(--x); border-left: 1px dashed var(--line); pointer-events: none; }
+.lr { display: grid; grid-template-columns: 200px 1fr 44px; align-items: center; gap: 12px; font-size: 13.5px; }
+.lr .n { color: var(--muted); }
+.lr .tk { position: relative; height: 22px; border-radius: 4px; background: linear-gradient(90deg, var(--ok-soft) 0 47.4%, transparent 47.4%); box-shadow: inset 0 -1px var(--line); }
+.lr .tk i { position: absolute; top: 50%; left: var(--x); width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--fg); box-shadow: 0 0 0 2px var(--bg); cursor: default; }
+.lr b { font-weight: 500; text-align: right; }
+.ladder { overflow: hidden; }
+.ba { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.ba-h, .ba-r { display: grid; grid-template-columns: 1fr 1fr; }
+.ba-h span { padding: 10px 16px; background: var(--frame); }
+.ba-r { box-shadow: inset 0 1px var(--line); }
+.ba-r p { display: flex; gap: 10px; padding: 12px 16px; font-size: 14px; min-width: 0; }
+.ba-r .was { color: var(--muted); }
+.x { color: var(--accent); font-weight: 600; }
+.v { color: var(--ok); font-weight: 600; }
+details.more summary { cursor: pointer; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding-block: 8px; }
+details.more .tbl { margin-top: 10px; }
+@media (max-width: 720px) {
+  .phones { grid-template-columns: minmax(0, 340px); }
+  .screen { height: 560px; }
+  .cmp-grid { grid-template-columns: 1fr; }
+  .hb, .lr { grid-template-columns: 1fr 44px; }
+  .hb .n, .lr .n { grid-column: 1 / -1; }
+  .hb b { text-align: right; }
+  .lad-axis { margin-left: 0; margin-right: 56px; }
+  .ba-r, .ba-h { grid-template-columns: 1fr; }
+  .ba-h span:last-child { display: none; }
+  .ba-r .was { padding-bottom: 0; }
+}
+
+footer { padding-block: 40px 56px; box-shadow: inset 0 1px var(--line); font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+
+@media (max-width: 900px) {
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .funnel { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 720px) {
+  .ask, .two, .kpis { grid-template-columns: 1fr; }
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; }
+  .week { grid-template-columns: 1fr; gap: 10px; }
+  .week-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .lb { grid-template-columns: 1fr; overflow-y: auto; }
+  .lb-text { overflow: visible; }
+  .strip img { max-height: 62dvh; }
+  nav.sec a { padding: 8px 7px; }
+  .logo { width: 76px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+.part { padding-top: 64px; box-shadow: inset 0 4px var(--accent); }
+.part-head { display: grid; gap: 12px; margin-bottom: 8px; }
+.part-head h2 { font-size: clamp(30px, 4.6vw, 52px); letter-spacing: -.045em; line-height: 1.08; }
+.part-head .eyebrow { color: var(--accent); }
+.part-head p { max-width: 62ch; color: var(--muted); }
+.muted, .muted-row td { color: var(--muted); }
+.ask-box.warn { border-color: var(--accent); }
+.ask-box p { font-size: 14.5px; max-width: 75ch; }
+.tbl td .acc { margin: 0; }
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <svg class="logo" viewBox="0 0 413.2 169.1" role="img" aria-label="PalSec Agcy">
+      <g fill="#ea0029">
+        <path d="M203.6,95l8.3-16.3c6.6,3.6,16,5.6,23.8,5.6s6.2-1.1,6.2-3.2-2-3.300-8.2-3.6c-16.1-.7-27.4-8.900-27.4-21.3s11.4-21.900,30.1-21.900,20.7,3,26.8,6.7l-8.900,15.7c-4.4-2.2-10.2-3.6-17-3.6s-7.5.9-7.5,3.3,1.7,2.8,6.5,3c18,1.1,29.2,8.3,29.2,21.5s-11.4,22.2-31.7,22.2-23-3.4-30.3-8.3Z"/>
+        <path d="M333.3,75.4h-45.9c1.3,5,6.6,8.9,14.9,8.9s11.9-1.6,16.9-5l11.8,13.2c-8.1,6.9-18.4,10.4-30,10.4-23.5,0-37.9-12.8-37.9-33.8s14.5-34.4,35.9-34.4,39,16.9,34.2,40.7ZM287.6,63.4h23.8c-.1-6.5-4.4-10.4-11.5-10.4s-12,4-12.3,10.4Z"/>
+        <path d="M330.7,68.9c0-20.6,14.5-34.2,36.3-34.2s19.2,3.7,25.9,10.3l-12.8,14.1c-3.3-3-7.3-4.6-11.6-4.6-8.3,0-14,5.7-14,14.3s5.7,14.3,14,14.3,8.9-1.7,12.4-5.2l13.2,13.9c-7.5,7.3-16.6,11.1-26.7,11.1-22.6,0-36.7-13-36.7-34Z"/>
+        <path d="M85.6,68.8c0,20-12.7,34-30.7,34s-13.7-2.4-19-7.1v33H11.9V36.2h20.9l1.3,7.5c5.6-5.9,12.4-8.9,20.9-8.9,18,0,30.7,14,30.7,34ZM61.8,68.8c0-8.5-5.3-14.1-13.1-14.1s-13.1,5.7-13.1,14.1,5.3,14.1,13.1,14.1,13.1-5.7,13.1-14.1Z"/>
+        <path d="M156.2,36.2v65.3h-20.9l-1.3-7.7c-5.6,5.9-12.6,9-20.9,9-18,0-30.7-14-30.7-34s12.7-34,30.7-34,15.3,2.9,20.9,8.9l1.3-7.5h20.9ZM132.4,68.8c0-8.5-5.3-14.1-13.1-14.1s-13.1,5.7-13.1,14.1,5.3,14.1,13.1,14.1,13.1-5.7,13.1-14.1Z"/>
+        <path d="M165.2,7.4h24v94h-24V7.4Z"/>
+      </g>
+      <g class="ink">
+        <path d="M297.1,119.7v28.8h-7.9l-.6-3.4c-2.4,2.6-5.7,4-9.6,4-8.1,0-13.8-6.1-13.8-15s5.7-15,13.8-15,7.2,1.4,9.6,4l.6-3.4h7.9ZM288.1,134.1c0-4.3-2.8-7.3-6.9-7.300s-6.8,3-6.8,7.3,2.8,7.3,6.8,7.3,6.9-3,6.9-7.3Z"/>
+        <path d="M331.8,152.9c0,7.3-6.3,12.1-16,12.1s-16.2-5.5-15.4-13.7h8.8c-.2,3.8,2.3,6,6.6,6s6.5-1.9,6.5-4.8-2.3-4.6-6.4-4.6c-9.6,0-15.9-5.7-15.9-14.6s6.5-14.5,15.8-14.5,4.5.5,6.5,1.4l3.4-4.2,6.7,4.8-3.800,4.5c2,2.3,2.9,4.8,2.9,7.9s-2.2,8-5.9,10.4c3.9,1.7,6.1,5,6.1,9.2ZM322.6,133.4c0-4.1-2.7-6.8-6.8-6.8s-6.8,2.7-6.8,6.8,2.7,6.8,6.8,6.8,6.8-2.7,6.8-6.8Z"/>
+        <path d="M333.5,134.1c0-9,6.4-15.1,15.7-15.1s8.3,1.6,11.3,4.5l-5.1,5.5c-1.6-1.5-3.6-2.3-5.8-2.3-4.2,0-7.1,2.9-7.1,7.3s2.9,7.3,7.1,7.3,4.4-.9,6.1-2.5l5.2,5.5c-3.3,3.2-7.1,4.8-11.5,4.8-9.7,0-15.9-5.8-15.9-15Z"/>
+        <path d="M394,119.7l-18,41.3h-9.7l5.6-12.9-11.2-28.4h9.9l3.3,9.1,3.1,9.4,3.4-9.4,3.7-9.1h9.9Z"/>
+        <path d="M396.4,144.1c0-2.9,2.2-5,5.3-5s5.2,2,5.2,5-2.2,5-5.2,5-5.3-2.1-5.3-5Z"/>
+      </g>
+    </svg>
+    <nav class="sec" aria-label="Seccions">
+      <a href="#resum">Resum</a>
+      <a href="#desembre">Desembre</a>
+      <a href="#carrussels">Carrussels</a>
+      <a href="#calendari">Calendari</a>
+      <a href="#lleida">Lleida</a>
+      <a href="#tremp">Tremp</a>
+      <a href="#feed">Feed</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <span class="eyebrow">Estudi Dental Carrera · Proposta d'Instagram de gener 2027</span>
+    <h1>Què publicarem al gener i <em>què ens ha ensenyat el desembre</em></h1>
+    <p class="lead">19 publicacions per als dos comptes d'Instagram, del 7 al 29 de gener. Al desembre, les fotos de l'equip treballant van arribar a molta més gent que els carrussels, i el gener es construeix a partir d'això. Toqueu qualsevol post per veure'l sencer.</p>
+  </div>
+
+  <section id="resum">
+    <div class="sec-head"><span class="eyebrow">Resum en 30 segons</span><h2>El gener, d'un cop d'ull</h2></div>
+    <div class="tiles">
+      <div class="tile red"><span class="eyebrow">Millor post de desembre</span><span class="big num">1.069</span><p>Comptes als quals va arribar la foto de la Dra. Isabel Sierra treballant (16/12). Un carrusel de Lleida arriba a uns 95.</p></div>
+      <div class="tile"><span class="eyebrow">Abast de Lleida</span><span class="big num">+63 %</span><p>1.245 comptes únics de l'1 al 21 de desembre, davant de 766 els mateixos dies de novembre.</p></div>
+      <div class="tile"><span class="eyebrow">Publicacions de gener</span><span class="big num">19</span><p>12 a Lleida (6 fotos) i 7 a Tremp (4 fotos). Lleida a les 19:00 i Tremp a les 19:30.</p></div>
+      <div class="tile"><span class="eyebrow">Portades fetes amb IA</span><span class="big num">0</span><p>Totes les imatges són fotos reals de l'equip i de les clíniques.</p></div>
+    </div>
+    <div class="ask"><div class="ask-box"><h3>Com treballem al gener</h3><ul>
+      <li>Alternem sempre foto real i carrusel: mai dues publicacions seguides del mateix tipus.</li>
+      <li>Les fotos de l'equip treballant van els dilluns, dimecres i dijous, els dies que millor van funcionar.</li>
+      <li>Tremp torna a tenir fotos pròpies de l'equip de Tremp, cap de Lleida, i cap de ja publicades.</li>
+      <li>Els temes surten de cerques de Google on la clínica ja apareix però encara lluny: bony a la geniva, endodòncia, ortodòncia infantil, taques i implant o pont.</li>
+      <li>Cap garantia ni promesa. Els textos surten de les guies ja publicades a la web.</li>
+      <li>Pausa fins al 6 de gener. Comencem el dijous 7.</li>
+    </ul></div></div>
+  </section>
+
+  <section id="desembre">
+    <div class="sec-head"><span class="eyebrow">Instagram al desembre · de l'1 al 21</span><h2>Què ha funcionat i què no</h2>
+    <p>Comparem amb els mateixos dies de novembre. Es van publicar a l'hora les 17 publicacions programades, sense cap error.</p></div>
+    <div class="tbl"><table>
+      <thead><tr><th></th><th class="r">Lleida nov.</th><th class="r">Lleida des.</th><th class="r">Tremp nov.</th><th class="r">Tremp des.</th></tr></thead>
+      <tbody>
+        <tr><td>Comptes únics als quals arribem</td><td class="r num">766</td><td class="r num">1.245</td><td class="r num">1.698</td><td class="r num">643</td></tr>
+        <tr><td>Visites al perfil</td><td class="r num">57</td><td class="r num">161</td><td class="r num">155</td><td class="r num">73</td></tr>
+        <tr><td>Seguidors (variació i total al 21/12)</td><td class="r num">—</td><td class="r num">+9 · 678</td><td class="r num">—</td><td class="r num">−1 · 735</td></tr>
+      </tbody></table></div>
+    <div class="sub"><h3>Ha funcionat</h3><ul class="done">
+      <li><span>Fotos</span><span><strong>Les fotos de l'equip treballant.</strong> La Dra. Isabel Sierra (1.069 comptes), la Lisbeth i el Dr. Joan superen tots els carrussels del mes. A Lleida, tot el salt d'abast arriba a partir del 16/12.</span></li>
+      <li><span>Web</span><span><strong>Instagram porta gent al web:</strong> 13 clics des del perfil de Lleida (4 al novembre) i 23 visitants que arriben d'Instagram.</span></li>
+    </ul></div>
+    <div class="sub"><h3>No ha funcionat</h3><ul class="done">
+      <li><span>Carrussels</span><span><strong>Es queden a uns 95 comptes a Lleida</strong>, igual que al novembre, tant si porten text com il·lustració. A Tremp, la portada feta amb IA va arribar menys que la de text (139 davant de 247).</span></li>
+      <li><span>Tremp</span><span><strong>Tremp sense fotos pròpies baixa un 62 %.</strong> Al desembre només hi va haver carrussels. Al novembre, la foto de l'equip de Tremp havia arribat a 1.460 comptes.</span></li>
+    </ul></div>
+    <p class="small">Font: estadístiques d'Instagram a través de Zernio, llegides el 22/12.</p>
+  </section>
+
+  <section id="carrussels">
+    <div class="sec-head"><span class="eyebrow">El canvi principal</span><h2>Com millorem els carrussels</h2></div>
+    <ol class="steps">
+      <li><span><strong>Portada amb una persona real de l'equip.</strong> La gent s'atura quan veu una cara. Ja és així a totes les portades d'aquest mes.</span></li>
+      <li><span><strong>Titular curt i la resposta a la segona diapositiva.</strong> Instagram torna a ensenyar el carrusel per la segona imatge a qui no l'ha obert: és una segona oportunitat.</span></li>
+      <li><span><strong>Màxim 7 diapositives i una pregunta al text</strong>, perquè la gent comenti.</span></li>
+      <li><span><strong>Mesurem als 3 dies.</strong> Si un carrusel no passa de 150 comptes a Lleida o de 250 a Tremp, al febrer en farem només un per setmana i la resta seran fotos.</span></li>
+    </ol>
+  </section>
+
+  <section id="calendari">
+    <div class="sec-head"><span class="eyebrow">Calendari</span><h2>Setmana a setmana</h2><p>Lleida a les 19:00 i Tremp a les 19:30.</p></div>
+    <div class="legend"><span><i class="acc L">L</i> Compte de Lleida</span><span><i class="acc T">T</i> Compte de Tremp</span></div>
+    <div id="weeks"></div>
+  </section>
+
+  <section id="lleida">
+    <div class="acct-head"><div class="sec-head" style="margin:0"><span class="eyebrow">Compte de Lleida · 12 publicacions</span><h2>Contingut de Lleida</h2></div>
+      <p class="facts">Carrer Major, 74-76, 3r 3a · 973 26 88 26</p></div>
+    <div class="grid" id="grid-L"></div>
+    <p class="note">De cada carrusel s'ensenya la portada. La llista de diapositives és dins de cada post.</p>
+  </section>
+
+  <section id="tremp">
+    <div class="acct-head"><div class="sec-head" style="margin:0"><span class="eyebrow">Compte de Tremp · 7 publicacions</span><h2>Contingut de Tremp</h2></div>
+      <p class="facts">Carrer Montllobar, 22 · 973 44 75 34</p></div>
+    <div class="grid" id="grid-T"></div>
+    <p class="note">Totes les fotos de Tremp són de l'equip de Tremp i no s'han publicat abans.</p>
+  </section>
+
+  <section id="feed">
+    <div class="sec-head"><span class="eyebrow">Com es veurà</span><h2>El feed dels dos comptes a finals de gener</h2>
+    <p>La publicació més nova és a dalt a l'esquerra. A sota queda el que ja es va publicar al desembre.</p></div>
+    <div class="phones">
+      <figure class="phone"><div class="screen"><img src="img/feed/lleida.jpg" alt="Maqueta del feed d'Instagram de Lleida amb les publicacions de desembre i gener" width="720" height="3033" loading="lazy"></div><figcaption><i class="acc L">L</i> Lleida · 12 publicacions noves</figcaption></figure>
+      <figure class="phone"><div class="screen"><img src="img/feed/tremp.jpg" alt="Maqueta del feed d'Instagram de Tremp amb les publicacions de desembre i gener" width="720" height="1753" loading="lazy"></div><figcaption><i class="acc T">T</i> Tremp · 7 publicacions noves</figcaption></figure>
+    </div>
+  </section>
+
+  <footer><span>PalSec Agcy · per a Estudi Dental Carrera</span><span>Proposta · 30 de desembre de 2026</span></footer>
+</main>
+<dialog id="post" aria-label="Detall de la publicació">
+  <div class="lb">
+    <div class="lb-media">
+      <div class="strip" id="strip" tabindex="0" aria-label="Diapositives"></div>
+      <div class="lb-nav">
+        <button type="button" id="prev" aria-label="Diapositiva anterior">←</button>
+        <div class="dots" id="dots"></div>
+        <button type="button" id="next" aria-label="Diapositiva següent">→</button>
+      </div>
+    </div>
+    <div class="lb-text" id="lbtext"></div>
+  </div>
+</dialog>
+
+<script>
+const P = [{"c": "L26", "a": "L", "d": 7, "day": "dj 7 gen", "h": "19:00", "f": "Foto", "n": 1, "nsl": 1, "t": "Tornem: com és la primera visita", "img": "Foto real", "ai": false, "sl": null, "cap": "Tornem a obrir després de Reis. Si aquest any vols començar per una revisió, així és la primera visita a Lleida:\n\nDura uns 60 minuts. Mirem el que et preocupa, revisem la boca i t'expliquem què veiem i quines opcions hi ha. És de pagament i t'ho diem abans de venir.\n\nA la bio tens la guia de la primera visita. Truca'ns al 973 26 88 26 o escriu-nos per WhatsApp.", "tg": "#dentistalleida #lleida #primeravisita #estudidentalcarrera"}, {"c": "L27", "a": "L", "d": 8, "day": "dv 8 gen", "h": "19:00", "f": "Carrusel", "n": 1, "nsl": 7, "t": "5 hàbits de gener que la boca agraeix", "img": "Portada amb foto real", "ai": false, "sl": ["Portada — 5 hàbits de gener que la boca agraeix. / Petits, i fàcils de mantenir tot l'any.", "1 — Raspallat suau, dues vegades al dia, amb pasta fluorada. / Fort no vol dir millor: un raspallat massa fort pot fer sagnar la geniva.", "2 — Netejar entre les dents. / El raspall no hi arriba. Demana quin accessori et va millor i com fer-lo servir sense forçar.", "3 — Fixar-te si et sagnen les genives. / Quan passa i si es repeteix. És una dada útil per a la revisió, encara que no faci mal.", "4 — Apuntar el que notes. / Sensibilitat, una vora trencada, un bony. Si ho portes anotat, la visita aprofita més.", "5 — Posar data a la revisió. / Cada quan depèn de cada boca: pregunta quin interval és el teu.", "Tancament — Guarda't aquest post i comparteix-lo. / 973 26 88 26 · Enllaç a la bio"], "cap": "5 hàbits petits per començar l'any. Quin et costa més?\n\nRaspallat suau amb pasta fluorada. Netejar entre les dents. Fixar-te si sagnen les genives. Apuntar el que notes. I posar data a la revisió.\n\nPrimera visita a Lleida: 973 26 88 26.", "tg": "#dentistalleida #lleida #saluddental #higienedental"}, {"c": "T15", "a": "T", "d": 8, "day": "dv 8 gen", "h": "19:30", "f": "Foto", "n": 1, "nsl": 1, "t": "Tornem: horari de Tremp", "img": "Foto real", "ai": false, "sl": null, "cap": "Tornem a obrir després de Reis. L'horari de la clínica de Tremp:\n\nDilluns i dimecres, de 10 a 17 h. Dimarts i dijous, de 10 a 13 h i de 16 a 20 h. Divendres, de 10 a 15 h.\n\nEns trobaràs al carrer Montllobar, 22. Truca'ns al 973 44 75 34.", "tg": "#dentistatremp #tremp #pallarsjussa #estudidentaltremp"}, {"c": "L28", "a": "L", "d": 11, "day": "dl 11 gen", "h": "19:00", "f": "Foto", "n": 1, "nsl": 1, "t": "Em sagnen les genives", "img": "Foto real", "ai": false, "sl": null, "cap": "Et sagnen les genives quan et raspalles?\n\nÉs un motiu per revisar-les, encara que no faci mal. Hi poden influir la placa a la vora de la geniva, un raspallat massa fort o un aparell que frega. Fixa't si passa sempre al mateix punt i si es repeteix, i explica-ho a la visita.\n\nA la imatge, la Lisbeth Coca, higienista a Lleida. A la bio tens la guia completa.\n\nPrimera visita a Lleida: 973 26 88 26.", "tg": "#dentistalleida #lleida #genives #higienedental"}, {"c": "L29", "a": "L", "d": 13, "day": "dc 13 gen", "h": "19:00", "f": "Carrusel", "n": 1, "nsl": 7, "t": "Fèrula de descàrrega: 5 dubtes", "img": "Portada amb foto real", "ai": false, "sl": ["Portada — Fèrula de descàrrega: 5 dubtes abans de fer-ne una.", "Què és? — Un aparell que es col·loca sobre les dents i en separa les superfícies.", "Per a què? — Pot ajudar a protegir les dents quan prems o fregues, de dia o de nit. Abans convé concretar què es vol protegir.", "I si fa mal la mandíbula? — El dolor mandibular necessita una valoració pròpia: dents, músculs i hàbits.", "Sempre cal? — No. Alguns casos lleus només necessiten observació o altres mesures.", "I després? — L'ajust i els controls formen part del tractament. Porta-la a les revisions.", "Tancament — Guarda't aquest post. / 973 26 88 26 · Enllaç a la bio"], "cap": "Prems les dents de nit? Abans de fer una fèrula de descàrrega, convé saber això.\n\nÉs un aparell que separa les dents i pot ajudar a protegir-les. Però no sempre cal, i el dolor de mandíbula es valora a part. L'ajust i els controls formen part del tractament.\n\nA la bio tens la guia completa. Primera visita a Lleida: 973 26 88 26.", "tg": "#dentistalleida #lleida #bruxisme #ferula"}, {"c": "T16", "a": "T", "d": 13, "day": "dc 13 gen", "h": "19:30", "f": "Carrusel", "n": 1, "nsl": 0, "t": "5 hàbits de gener que la boca agraeix", "img": "Portada amb foto real", "ai": false, "sl": [], "cap": "5 hàbits petits per començar l'any. Quin et costa més?\n\nRaspallat suau amb pasta fluorada. Netejar entre les dents. Fixar-te si sagnen les genives. Apuntar el que notes. I posar data a la revisió.\n\nTremp: 973 44 75 34.", "tg": "#dentistatremp #tremp #saluddental #higienedental"}, {"c": "L30", "a": "L", "d": 14, "day": "dj 14 gen", "h": "19:00", "f": "Foto", "n": 1, "nsl": 1, "t": "Implant o pont: què es mira", "img": "Foto real", "ai": false, "sl": null, "cap": "Et falta una dent: implant o pont?\n\nNo es decideix només mirant el forat. Un implant es col·loca a l'os; un pont es recolza en altres suports, sovint les dents del costat. Per comparar-los es miren les dents veïnes, l'os, la geniva, les fases i el manteniment. I de vegades també té sentit valorar no reposar-la.\n\nA la imatge, el Dr. Joan Carrera Carrillo a Lleida. A la bio tens la guia.\n\nPrimera visita a Lleida: 973 26 88 26.", "tg": "#dentistalleida #lleida #implantsdentals #implants"}, {"c": "T17", "a": "T", "d": 15, "day": "dv 15 gen", "h": "19:30", "f": "Foto", "n": 1, "nsl": 1, "t": "Em sagnen les genives", "img": "Foto real", "ai": false, "sl": null, "cap": "Et sagnen les genives quan et raspalles?\n\nÉs un motiu per revisar-les, encara que no faci mal. Fixa't si passa sempre al mateix punt i si es repeteix, i explica-ho a la visita.\n\nTremp: 973 44 75 34. A la bio tens la guia completa.", "tg": "#dentistatremp #tremp #genives #higienedental"}, {"c": "L31", "a": "L", "d": 19, "day": "dt 19 gen", "h": "19:00", "f": "Carrusel", "n": 1, "nsl": 7, "t": "Ortodòncia infantil: quan la primera valoració", "img": "Portada amb foto real", "ai": false, "sl": ["Portada (foto) — Ortodòncia infantil: quan fer la primera valoració?", "Quan? — L'Associació Americana d'Ortodoncistes recomana una primera valoració com a màxim als 7 anys.", "Vol dir aparells? — No. Revisar i començar un tractament són decisions diferents.", "Què es mira? — La mossegada, el recanvi de dents i el creixement, no només una dent torta.", "I si es proposa esperar? — El seguiment ha de tenir un objectiu i una propera revisió.", "Què portar — Hàbits, cops antics, informes i des de quan ho heu notat.", "Tancament — Guarda't aquest post. / 973 26 88 26 · Enllaç a la bio"], "cap": "Quan convé que un ortodoncista miri la boca del teu fill o filla?\n\nL'Associació Americana d'Ortodoncistes recomana una primera valoració com a màxim als 7 anys. No vol dir posar aparells: es mira la mossegada, el recanvi de dents i el creixement, i moltes vegades el que toca és fer seguiment.\n\nA la bio tens la guia. Primera visita a Lleida: 973 26 88 26.", "tg": "#dentistalleida #lleida #ortodonciainfantil #infants"}, {"c": "L32", "a": "L", "d": 20, "day": "dc 20 gen", "h": "19:00", "f": "Foto", "n": 1, "nsl": 1, "t": "Composite: reparar una vora o tancar un espai", "img": "Foto real", "ai": false, "sl": null, "cap": "Una vora trencada o un espai entre dents: es pot arreglar amb composite?\n\nEl composite és una resina que es fa servir per restaurar dents o canviar-ne algunes formes. Abans d'afegir material cal entendre per què hi ha aquell defecte i com mossegues. No és el mateix reparar una vora que fer una faceta.\n\nA la imatge, la Dra. Isabel Sierra a Lleida. A la bio tens la guia.\n\nPrimera visita a Lleida: 973 26 88 26.", "tg": "#dentistalleida #lleida #composite #estetica"}, {"c": "T18", "a": "T", "d": 20, "day": "dc 20 gen", "h": "19:30", "f": "Carrusel", "n": 1, "nsl": 0, "t": "Ortodòncia infantil: quan la primera valoració", "img": "Portada amb foto real", "ai": false, "sl": [], "cap": "Quan convé que un ortodoncista miri la boca del teu fill o filla?\n\nL'Associació Americana d'Ortodoncistes recomana una primera valoració com a màxim als 7 anys. No vol dir posar aparells: es mira la mossegada, el recanvi de dents i el creixement.\n\nTremp: 973 44 75 34.", "tg": "#dentistatremp #tremp #ortodonciainfantil #infants"}, {"c": "L33", "a": "L", "d": 22, "day": "dv 22 gen", "h": "19:00", "f": "Carrusel", "n": 1, "nsl": 7, "t": "Un bony a la geniva: quan consultar", "img": "Portada amb foto real", "ai": false, "sl": ["Portada — Tens un bony a la geniva? Quan consultar.", "No sempre és una infecció — Bony descriu una forma, no una causa. L'aspecte i el dolor no basten per saber què és.", "Encara que no faci mal — Convé que el valori un dentista, també si marxa i torna.", "Quan és urgent — Dolor important, pus, inflor de la cara, febre o malestar: demana atenció odontològica urgent.", "Si costa respirar o empassar — O la inflor avança ràpid: truca al 112.", "Què anotar — Quan el vas veure, si ha canviat, si drena, i si a prop hi ha una dent amb un empastament gran o un cop antic.", "Tancament — Guarda't aquest post. / 973 26 88 26 · Enllaç a la bio"], "cap": "Un bony a la geniva necessita que el miri un dentista, encara que no faci mal i encara que vagi i vingui.\n\nSi hi ha dolor important, pus, inflor de la cara, febre o malestar, demana atenció urgent. Si costa respirar o empassar, truca al 112.\n\nA la bio tens la guia. Lleida: 973 26 88 26.", "tg": "#dentistalleida #lleida #genives #urgenciesdentals"}, {"c": "T19", "a": "T", "d": 22, "day": "dv 22 gen", "h": "19:30", "f": "Foto", "n": 1, "nsl": 1, "t": "Fèrula de descàrrega", "img": "Foto real", "ai": false, "sl": null, "cap": "Prems les dents de nit? Abans de fer una fèrula de descàrrega, convé saber això.\n\nPot ajudar a protegir les dents, però no sempre cal, i el dolor de mandíbula es valora a part. L'ajust i els controls formen part del tractament.\n\nTremp: 973 44 75 34. A la bio tens la guia.", "tg": "#dentistatremp #tremp #bruxisme #ferula"}, {"c": "L34", "a": "L", "d": 25, "day": "dl 25 gen", "h": "19:00", "f": "Foto", "n": 1, "nsl": 1, "t": "Panoràmica o CBCT: per a què serveix cada prova", "img": "Foto real", "ai": false, "sl": null, "cap": "Panoràmica o CBCT: per què et demanen una prova o l'altra?\n\nLa panoràmica dona una visió general de dents i maxil·lars en dues dimensions. El CBCT dona informació en tres dimensions i es fa quan cal una dada que altres proves no donen. No és una prova per fer «per tenir-ho tot mirat».\n\nSi tens proves recents, porta-les: pot evitar repetir-les. A la bio tens la guia.\n\nPrimera visita a Lleida: 973 26 88 26.", "tg": "#dentistalleida #lleida #radiografia #diagnostic"}, {"c": "L35", "a": "L", "d": 26, "day": "dt 26 gen", "h": "19:00", "f": "Carrusel", "n": 1, "nsl": 7, "t": "Taques a les dents: neteja o blanquejament?", "img": "Portada amb foto real", "ai": false, "sl": ["Portada (foto) — Taques a les dents: neteja o blanquejament?", "Primer, què ha canviat — Una sola dent, una zona o tot el color? Des de quan?", "Netejar no és blanquejar — Netejar i aclarir el color són objectius diferents.", "Una dent que canvia sola — Si coincideix amb un cop o molèsties, comenta-ho.", "La foto no basta — Ni el color ni una foto permeten saber l'origen.", "Què portar — El nom de productes nous i la medicació, si n'hi ha.", "Tancament — Guarda't aquest post. / 973 26 88 26 · Enllaç a la bio"], "cap": "Una taca a les dents: neteja o blanquejament?\n\nDepèn de l'origen, i la foto o el color no ho diuen. Netejar i aclarir el color són coses diferents. Si una sola dent canvia de color o coincideix amb un cop, comenta-ho a la visita.\n\nA la bio tens la guia. Primera visita a Lleida: 973 26 88 26.", "tg": "#dentistalleida #lleida #blanquejament #taques"}, {"c": "T20", "a": "T", "d": 27, "day": "dc 27 gen", "h": "19:30", "f": "Carrusel", "n": 1, "nsl": 0, "t": "Un bony a la geniva: quan consultar", "img": "Portada amb foto real", "ai": false, "sl": [], "cap": "Un bony a la geniva necessita que el miri un dentista, encara que no faci mal i encara que vagi i vingui.\n\nSi hi ha dolor important, pus, inflor de la cara, febre o malestar, demana atenció urgent. Si costa respirar o empassar, truca al 112.\n\nTremp: 973 44 75 34.", "tg": "#dentistatremp #tremp #genives #urgenciesdentals"}, {"c": "L36", "a": "L", "d": 28, "day": "dj 28 gen", "h": "19:00", "f": "Foto", "n": 1, "nsl": 1, "t": "Implants: el manteniment continua", "img": "Foto real", "ai": false, "sl": null, "cap": "Ja tens l'implant posat. I ara?\n\nEl manteniment continua. Cal netejar cada dia al voltant de la geniva i dels espais que deixa la pròtesi, i seguir els controls que s'adaptin al teu cas. Que no faci mal no vol dir que tot estigui bé: si sagna, fa mal gust o notes que es mou, consulta sense esperar.\n\nA la bio tens la guia.\n\nPrimera visita a Lleida: 973 26 88 26.", "tg": "#dentistalleida #lleida #implantsdentals #manteniment"}, {"c": "L37", "a": "L", "d": 29, "day": "dv 29 gen", "h": "19:00", "f": "Carrusel", "n": 1, "nsl": 7, "t": "Endodòncia: el que convé saber abans", "img": "Portada amb foto real", "ai": false, "sl": ["Portada — Et proposen una endodòncia? El que convé saber abans.", "Què és — Es tracta l'interior de la dent quan la polpa està inflamada o infectada.", "Per què passa — Una càries profunda, una fissura o un cop la poden afectar.", "El dolor no ho decideix — Cal explorar i fer les proves necessàries.", "Després ve la dent — La restauració final forma part del pla.", "Pregunta — Què heu vist a la imatge, quanta dent queda i quins controls caldran.", "Tancament — Guarda't aquest post. / 973 26 88 26 · Enllaç a la bio"], "cap": "T'han proposat una endodòncia i tens dubtes? És normal.\n\nEs tracta l'interior de la dent quan la polpa està inflamada o infectada. El dolor, sol, no decideix el tractament, i la restauració final forma part del pla.\n\nA la bio tens la guia. Primera visita a Lleida: 973 26 88 26.", "tg": "#dentistalleida #lleida #endodoncia #dents"}, {"c": "T21", "a": "T", "d": 29, "day": "dv 29 gen", "h": "19:30", "f": "Foto", "n": 1, "nsl": 1, "t": "Implant o pont: què es mira", "img": "Foto real", "ai": false, "sl": null, "cap": "Et falta una dent: implant o pont?\n\nNo es decideix només mirant el forat. Es miren les dents veïnes, l'os, la geniva, les fases i el manteniment. I de vegades també té sentit valorar no reposar-la.\n\nTremp: 973 44 75 34. A la bio tens la guia.", "tg": "#dentistatremp #tremp #implantsdentals #implants"}];
+const byCode = Object.fromEntries(P.map(p => [p.c, p]));
+const src = (p, i) => `img/${p.c}/${i}.jpg`;
+const esc = s => String(s).replace(/[&<>"]/g, ch => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[ch]));
+const fmt = p => p.nsl > 1 ? `${p.f} · ${p.nsl}` : p.f;
+const weeks = [
+  { k:"Setmana 1", r:"7–8 gen", from:1, to:10 },
+  { k:"Setmana 2", r:"11–15 gen", from:11, to:17 },
+  { k:"Setmana 3", r:"19–22 gen", from:18, to:24 },
+  { k:"Setmana 4", r:"25–29 gen", from:25, to:31 }
+];
+const order = P.slice().sort((a, b) => a.d - b.d || a.h.localeCompare(b.h));
+document.getElementById("weeks").innerHTML = weeks.map(w => {
+  const items = order.filter(p => p.d >= w.from && p.d <= w.to);
+  return `<div class="week"><div class="week-label"><strong>${w.k}</strong><span class="eyebrow">${w.r} · ${items.length} posts</span></div>
+    <div class="week-row">${items.map(p => `<button type="button" class="mini" data-c="${p.c}" aria-label="Obrir ${p.c}: ${esc(p.t)}">
+      <img src="${src(p,1)}" alt="" loading="lazy" width="720" height="900">
+      <span class="meta"><i class="acc ${p.a}">${p.c}</i>${p.day.replace(" gen","")} · ${p.h}</span>
+      <span class="t">${esc(p.t)}</span></button>`).join("")}</div></div>`;
+}).join("");
+["L", "T"].forEach(a => {
+  document.getElementById("grid-" + a).innerHTML = P.filter(p => p.a === a).map(p => `
+    <button type="button" class="card" data-c="${p.c}" aria-label="Obrir ${p.c}: ${esc(p.t)}">
+      <div class="ph"><img src="${src(p,1)}" alt="Portada de ${p.c}" loading="lazy" width="720" height="900"></div>
+      <span class="row"><i class="acc ${p.a}">${p.c}</i>${p.day} · ${p.h}</span>
+      <h3>${esc(p.t)}</h3>
+      <span class="chips"><span class="chip">${fmt(p)}</span><span class="chip">${p.img}</span></span>
+    </button>`).join("");
+});
+const dlg = document.getElementById("post"), strip = document.getElementById("strip"), dots = document.getElementById("dots");
+const prev = document.getElementById("prev"), next = document.getElementById("next");
+let cur = null;
+function open(code) {
+  const p = byCode[code]; cur = p;
+  strip.innerHTML = `<img src="${src(p, 1)}" alt="${p.c}, portada">`;
+  dots.innerHTML = ""; prev.style.display = next.style.display = "none";
+  const slides = p.sl && p.sl.length ? `<div class="blk"><span class="eyebrow">Diapositives</span><ol>${p.sl.map(s => `<li>${esc(s)}</li>`).join("")}</ol></div>` : "";
+  document.getElementById("lbtext").innerHTML = `
+    <div class="top-row"><span class="row eyebrow"><i class="acc ${p.a}">${p.c}</i> ${p.a === "L" ? "Lleida" : "Tremp"} · ${p.day} · ${p.h}</span>
+      <button type="button" class="lb-close" id="close" aria-label="Tancar">✕</button></div>
+    <h3>${esc(p.t)}</h3>
+    <span class="chips"><span class="chip">${fmt(p)}</span><span class="chip">${p.img}</span></span>
+    ${slides}
+    <div class="blk"><span class="eyebrow">Text del post</span><p class="caption">${esc(p.cap)}</p></div>
+    <p class="tags">${esc(p.tg)}</p>`;
+  document.getElementById("close").onclick = () => dlg.close();
+  dlg.showModal(); strip.scrollLeft = 0;
+}
+document.addEventListener("click", e => { const b = e.target.closest("[data-c]"); if (b) open(b.dataset.c); });
+dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+</script>
